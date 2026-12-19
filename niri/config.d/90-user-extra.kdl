@@ -1,50 +1,21 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// 90 — Your personal overrides
+// 90 — Personal overrides (edit freely)
 // ─────────────────────────────────────────────────────────────────────────────
-//
-// This file is YOURS. iNiR updates will never overwrite it.
-// Put any custom configuration here: extra binds, per-app window rules,
-// output configuration, named workspaces, etc.
-//
-// Since Niri evaluates config top-to-bottom, settings here take effect
-// after all other config.d files. For window-rule properties, all matching
-// rules accumulate. For scalar values (like gaps), the last one wins.
-//
+// Add your own binds/rules here. This file is yours to customize.
 // Examples:
 //
-//   // Named workspaces (sticky, always present)
-//   workspace "browser"
-//   workspace "code"
-//   workspace "music"
+//   binds {
+//       Mod+P { spawn "fuzzel"; }                 // app launcher
+//       Mod+Alt+U { spawn "/path/to/script.sh"; }
+//   }
 //
-//   // Per-app workspace assignment
 //   window-rule {
 //       match app-id="firefox"
 //       open-on-workspace "browser"
 //   }
 //
-//   // Extra keybind
-//   binds {
-//       Mod+P { spawn "rofi" "-show" "drun"; }
-//   }
-//
-//   // Output config for your specific monitor
 //   output "DP-1" {
-//       mode "3440x1440@100.000"
+//       mode "1920x1080@60.000"
 //       scale 1
-//       position x=0 y=0
 //   }
 // ─────────────────────────────────────────────────────────────────────────────
-
-
-   binds {
-       Mod+space { spawn "vicinae" "toggle"; }
-
-       // Toggle UMS media server (Super+Alt+U)
-       Mod+Alt+U { spawn "/home/paimon/.local/bin/toggle-ums.sh"; }
-
-       // Read aloud (local Piper TTS): highlighted text / pick a file / stop.
-       Mod+Alt+R { spawn "/home/paimon/.local/bin/read-aloud" "selection"; }
-       Mod+Alt+F { spawn "/home/paimon/.local/bin/read-aloud" "pick"; }
-       Mod+Alt+S { spawn "/home/paimon/.local/bin/read-aloud" "stop"; }
-   }

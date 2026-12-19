@@ -51,8 +51,8 @@ Edit `~/.config/niri/config.d/70-binds.kdl` to change any of these (niri reloads
 | `Mod+Shift+T` | Toggle theme mode |
 | `Ctrl+Shift+W` | Wallpaper picker |
 | `Mod+Return` / `Mod+T` | Terminal (`alacritty` — edit to yours) |
-| `Mod+E` | File manager (`thunar` by default; change to `nautilus`/`dolphin`/`pcmanfm`) |
-| `Mod+/` or `Mod+,` | Hotkey/cheatsheet overlay (edit `Mod+,` to whatever you want) |
+| `Mod+E` | File manager (`nautilus` — change to thunar/dolphin/pcmanfm if you want) |
+| `Mod+/` / `Mod+,` | Hotkey overlay (shows configured binds). To change binds, edit `niri/config.d/70-binds.kdl`. |
 | `Mod+Q` | Close window |
 | `Mod+A` | Toggle float |
 | `Mod+D` | Maximize column |
@@ -65,6 +65,7 @@ Edit `~/.config/niri/config.d/70-binds.kdl` to change any of these (niri reloads
 
 ## Notes
 
-- Set your terminal/file manager in `niri/config.d/70-binds.kdl` (look for the "Apps" section). If you use Nautilus instead of Thunar, change `spawn "thunar"` to `spawn "nautilus"`.
+- Set your terminal/file manager in `niri/config.d/70-binds.kdl` (look for the "Apps" section).
+- **Editable binds:** all keybinds live in `~/.config/niri/config.d/70-binds.kdl` (niri auto-reloads on save). The `Mod+/` overlay shows them but isn't editable itself — edit that file to add/change binds.
 - These are my machine's settings (keyboard layout, outputs). Prune anything you don't use from `niri/config.d/50-startup.kdl` and `niri/config.d/70-binds.kdl`.
 - No secrets are included.
