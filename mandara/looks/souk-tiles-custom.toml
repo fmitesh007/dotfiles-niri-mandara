@@ -1,0 +1,12 @@
+# A Mandara Look (Studio → Themes → Looks, `mandara msg look import`).
+format = 1
+id = "souk-tiles-custom"
+name = "Souk Tiles · Custom"
+author = ""
+parent = "souk-tiles"
+created = "2026-12-16"
+wallpaper_colors = false
+widgets = []
+
+[settings.theme]
+mode = "dark"

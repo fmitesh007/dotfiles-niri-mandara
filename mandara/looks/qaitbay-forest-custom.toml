@@ -1,0 +1,13 @@
+# A Mandara Look (Studio → Themes → Looks, `mandara msg look import`).
+format = 1
+id = "qaitbay-forest-custom"
+name = "Qaitbay Forest · Custom"
+author = ""
+parent = "qaitbay-forest"
+created = "2026-12-16"
+wallpaper_colors = false
+unset = ["theme.source.color", "theme.source.variant"]
+
+[settings.theme.source]
+kind = "preset"
+preset = "rose-pine"

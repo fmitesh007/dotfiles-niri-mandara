@@ -1,0 +1,130 @@
+# A Mandara Look (Studio → Themes → Looks, `mandara msg look import`).
+format = 1
+id = "corniche-dusk-custom"
+name = "Corniche Dusk · Custom"
+author = ""
+parent = "corniche-dusk"
+created = "2026-12-16"
+wallpaper_colors = true
+unset = ["theme.source.seed", "theme.source.variant"]
+
+[settings.theme.source]
+kind = "preset"
+preset = "nord"
+
+[[widgets]]
+id = "clock-3"
+enabled = true
+kind = "clock"
+face = "headline"
+seconds = false
+date = true
+weather = true
+audio_ring = false
+ring_progress = "hour"
+dial_numbers = true
+phrases = []
+subtitle = ""
+
+[widgets.place]
+displays = []
+anchor = "top-left"
+x = 0.04
+y = 0.07
+scale = 1.0
+opacity = 1.0
+depth = "front"
+rotation = 0.0
+flip_x = false
+flip_y = false
+
+[widgets.look]
+tone = "auto"
+accent = "accent"
+custom_color = ""
+custom_accent = ""
+font = "widgets"
+font_family = ""
+effect = "none"
+effect_strength = 1.0
+align = "auto"
+plate = "none"
+plate_opacity = 0.55
+plate_radius = 24.0
+plate_padding = 24.0
+plate_shape = "rect"
+plate_lobes = 12
+plate_depth = 0.08
+plate_skew = -12.0
+plate_chamfer = 14.0
+outline_width = 0.0
+outline_tone = "auto"
+outline_color = ""
+shadow = "none"
+shadow_x = 4.0
+shadow_y = 6.0
+shadow_blur = 14.0
+shadow_opacity = 0.35
+shadow_tone = "auto"
+shadow_color = ""
+header = ""
+header_size = 15.0
+header_rule = true
+chrome = "none"
+chrome_tone = "accent"
+chrome_color = ""
+tape_angle = 35.0
+
+[widgets.locale]
+numerals = "auto"
+calendar = "gregorian"
+language = ""
+hijri_in_arabic = true
+
+[widgets.analog]
+dial = "circle"
+dial_fill = false
+marks = "ticks"
+hour_hand = "classic"
+hand_width = 5.0
+seconds_style = "hand"
+date_style = "under"
+dial_turn = 0.0
+
+[widgets.face_options]
+shape = "cookie"
+spin = false
+square_dots = false
+unlit = 0.12
+line_gap = -0.18
+box_shape = "rect"
+week_strip = true
+slant = 12.0
+moon = true
+numerals = 0.22
+labels = true
+divider = false
+
+[[widgets.lines]]
+text = "{weekday}"
+size = 30.0
+weight = 300
+opacity = 0.8
+accent = false
+caps = true
+
+[[widgets.lines]]
+text = "{day} {month}"
+size = 22.0
+weight = 500
+opacity = 1.0
+accent = true
+caps = false
+
+[[widgets.lines]]
+text = "{time}"
+size = 120.0
+weight = 200
+opacity = 1.0
+accent = false
+caps = false

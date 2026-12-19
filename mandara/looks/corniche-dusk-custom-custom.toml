@@ -1,0 +1,14 @@
+# A Mandara Look (Studio → Themes → Looks, `mandara msg look import`).
+format = 1
+id = "corniche-dusk-custom-custom"
+name = "Corniche Dusk · Custom · Custom"
+author = ""
+parent = "corniche-dusk"
+created = "2026-12-16"
+wallpaper_colors = true
+unset = ["theme.source.seed", "theme.source.variant"]
+widgets = []
+
+[settings.theme.source]
+kind = "preset"
+preset = "nord"

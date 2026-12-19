@@ -1,0 +1,13 @@
+# A Mandara Look (Studio → Themes → Looks, `mandara msg look import`).
+format = 1
+id = "sea-glass-custom"
+name = "Sea Glass · Custom"
+author = ""
+parent = "sea-glass"
+created = "2026-12-20"
+wallpaper_colors = false
+unset = ["theme.source.color", "theme.source.variant"]
+
+[settings.theme.source]
+kind = "preset"
+preset = "rose-pine"
