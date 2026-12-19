@@ -36,7 +36,35 @@ mkdir -p ~/.config/umbriel
 cp umbriel/umbriel.toml ~/.config/umbriel/umbriel.toml
 ```
 
+## Keybinds (cheat sheet)
+
+Edit `~/.config/niri/config.d/70-binds.kdl` to change any of these (niri reloads on save).
+
+| Bind | Action |
+|---|---|
+| `Mod+Space` | Mandara launcher/search |
+| `Mod+B` | Mandara sidebar |
+| `Alt+V` | Mandara clipboard panel |
+| `Mod+Shift+E` / `Ctrl+Alt+Del` | Mandara session menu |
+| `Mod+Shift+S` / `Ctrl+Print` | Screenshot region (Mandara) |
+| `Print` / `Alt+Print` | Screenshot screen/window (Mandara) |
+| `Mod+Shift+T` | Toggle theme mode |
+| `Ctrl+Shift+W` | Wallpaper picker |
+| `Mod+Return` / `Mod+T` | Terminal (`alacritty` — edit to yours) |
+| `Mod+E` | File manager (`thunar` by default; change to `nautilus`/`dolphin`/`pcmanfm`) |
+| `Mod+/` | Hotkey/cheatsheet overlay |
+| `Mod+Q` | Close window |
+| `Mod+A` | Toggle float |
+| `Mod+D` | Maximize column |
+| `Mod+F` | Fullscreen |
+| `Mod+R` | Cycle column width (`Mod+-/=` fine resize) |
+| `Mod+H/J/K/L` (or arrows) | Focus/move windows |
+| `Mod+1-9` | Workspaces |
+| `Alt+Tab` | Window switcher (Mandara) |
+| Media/brightness keys | Volume/brightness/media via Mandara |
+
 ## Notes
 
-- These are my machine's settings (keyboard layout, outputs). Prune anything you don't use from `niri/config.d/50-startup.kdl` and `niri/config.d/70-binds.kdl`, and set your terminal/app in the binds.
+- Set your terminal/file manager in `niri/config.d/70-binds.kdl` (look for the "Apps" section). If you use Nautilus instead of Thunar, change `spawn "thunar"` to `spawn "nautilus"`.
+- These are my machine's settings (keyboard layout, outputs). Prune anything you don't use from `niri/config.d/50-startup.kdl` and `niri/config.d/70-binds.kdl`.
 - No secrets are included.

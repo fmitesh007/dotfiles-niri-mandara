@@ -21,10 +21,15 @@ binds {
     Ctrl+Shift+W        { spawn "mandara" "msg" "wallpaper" "picker" "toggle"; }
 
     // ═══════════════════════════════════════════════════════════════════════
-    // Apps
+    // Apps (edit these to match your system)
     // ═══════════════════════════════════════════════════════════════════════
-    Mod+Return          { spawn "alacritty"; }
-    Mod+T               { spawn "alacritty"; }
+    Mod+Return          { spawn "alacritty"; }          // terminal
+    Mod+T               { spawn "alacritty"; }          // terminal
+    Mod+E               { spawn "thunar"; }             // file manager (or: nautilus / dolphin / pcmanfm)
+
+    // Cheatsheet / help (niri built-in hotkey overlay)
+    Mod+Slash           { show-hotkey-overlay; }
+    Mod+Shift+Slash     { show-hotkey-overlay; }
 
     // ═══════════════════════════════════════════════════════════════════════
     // Window management
