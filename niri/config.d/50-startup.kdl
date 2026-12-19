@@ -1,49 +1,8 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // 50 — Processes spawned at login
 // ─────────────────────────────────────────────────────────────────────────────
-// Each line runs once when Niri starts. For daemons that support it,
-// xdg-desktop-autostart (systemd) is an alternative.
-//
-// Tip: use spawn-sh-at-startup for shell pipelines or variable expansion.
+// Runs once when niri starts. Add your autostart apps here.
 // ─────────────────────────────────────────────────────────────────────────────
 
-// Export XDG_MENU_PREFIX into the systemd user session and rebuild the
-// sycoca database so KDE/Qt apps see the correct .desktop entries.
-
-// Clipboard history: wl-paste watches the clipboard and cliphist stores it.
-// Text goes through clipboard-store.py, which strips browser markup: `--type
-// text` is a generic name, so when a page offers only text/html (an image, or
-// rich content out of an editor like ChatGPT's), wl-paste matches that and the
-// raw <meta http-equiv=...> markup is what would land in the history. Asking
-// for text/plain instead would drop those entries entirely.
-// Access via iNiR's clipboard overlay (Mod+V).
-spawn-at-startup "bash" "-c" "wl-paste --no-newline --type text --watch ~/.config/quickshell/inir/scripts/lib/accel-run clipboard-store &"
-spawn-at-startup "bash" "-c" "wl-paste --type image --watch inir __clipboard-image-store &"
-
-// Polkit authentication agent — needed for GUI sudo prompts (software install,
-// disk mount, etc.). iNiR's setup auto-detects which agent is installed and
-// patches this line accordingly (KDE, GNOME, MATE, LXQt, or lxpolkit).
-// spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1" // iNiR is the polkit agent now
-
-// ── iNiR shell ──────────────────────────────────────────────────────────────
-// >>> inir-managed-autostart >>>
-// Managed by iNiR Settings — add or remove entries via Settings › Autostart.
-spawn-at-startup "gtk-launch" "vicinae"
-// spawn-at-startup "gtk-launch" "equibop"
-// spawn-at-startup "gtk-launch" "xfce4-about"
-// spawn-at-startup "gtk-launch" "org.bluesabre.Mugshot"
-// <<< inir-managed-autostart <<<
-
-
-
-// Portal backend: prefer GNOME/GTK when running in Niri
-spawn-at-startup "sh" "-c" "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP; systemctl --user restart xdg-desktop-portal xdg-desktop-portal-gnome xdg-desktop-portal-gtk || systemctl --user restart xdg-desktop-portal"
-
-// iNiR is managed by the user systemd service (inir.service).
-// Do not add a compositor startup entry here or you'll get two shells.
-
-// BEGIN inir-systemd-environment
-// Export XDG_MENU_PREFIX into the systemd user session and rebuild the
-// sycoca database so KDE/Qt apps see the correct .desktop entries.
-spawn-at-startup "sh" "-c" "$HOME/.local/bin/inir __session-handoff systemd"
-// END inir-systemd-environment
+// Export session vars for portals/dbus-activated apps.
+spawn-at-startup "sh" "-c" "systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP && dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP"
