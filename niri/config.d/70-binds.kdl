@@ -30,6 +30,7 @@ binds {
     // Cheatsheet / help (niri built-in hotkey overlay)
     Mod+Slash           { show-hotkey-overlay; }
     Mod+Shift+Slash     { show-hotkey-overlay; }
+    Mod+Comma           { show-hotkey-overlay; }        // edit: replace with a command you want
 
     // ═══════════════════════════════════════════════════════════════════════
     // Window management

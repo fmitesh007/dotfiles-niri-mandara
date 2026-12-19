@@ -52,7 +52,7 @@ Edit `~/.config/niri/config.d/70-binds.kdl` to change any of these (niri reloads
 | `Ctrl+Shift+W` | Wallpaper picker |
 | `Mod+Return` / `Mod+T` | Terminal (`alacritty` — edit to yours) |
 | `Mod+E` | File manager (`thunar` by default; change to `nautilus`/`dolphin`/`pcmanfm`) |
-| `Mod+/` | Hotkey/cheatsheet overlay |
+| `Mod+/` or `Mod+,` | Hotkey/cheatsheet overlay (edit `Mod+,` to whatever you want) |
 | `Mod+Q` | Close window |
 | `Mod+A` | Toggle float |
 | `Mod+D` | Maximize column |
