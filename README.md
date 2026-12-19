@@ -52,7 +52,8 @@ Edit `~/.config/niri/config.d/70-binds.kdl` to change any of these (niri reloads
 | `Ctrl+Shift+W` | Wallpaper picker |
 | `Mod+Return` / `Mod+T` | Terminal (`alacritty` — edit to yours) |
 | `Mod+E` | File manager (`nautilus` — change to thunar/dolphin/pcmanfm if you want) |
-| `Mod+/` / `Mod+,` | Hotkey overlay (shows configured binds). To change binds, edit `niri/config.d/70-binds.kdl`. |
+| `Mod+/` | Hotkey overlay (shows configured binds) |
+| `Mod+,` | Mandara Studio (`mandara studio`) |
 | `Mod+Q` | Close window |
 | `Mod+A` | Toggle float |
 | `Mod+D` | Maximize column |

@@ -30,7 +30,7 @@ binds {
     // Cheatsheet / help (shows THIS file's binds; edit binds here to change it)
     Mod+Slash           { show-hotkey-overlay; }
     Mod+Shift+Slash     { show-hotkey-overlay; }
-    Mod+Comma           { show-hotkey-overlay; }        // edit: replace with any command you want
+    Mod+Comma           { spawn "mandara" "studio"; }    // Mandara Studio (edit to any command you want)
 
     // ═══════════════════════════════════════════════════════════════════════
     // Window management
